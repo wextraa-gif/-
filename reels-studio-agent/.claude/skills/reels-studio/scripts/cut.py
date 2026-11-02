@@ -22,7 +22,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from common import energy_db, load_audio, probe, speech_threshold, workdir_for  # noqa: E402
 
-FILLER = re.compile(r"^(э+|э-э+|ээ+|м+|мм+|ммм+|а-а+|аа+|эм+|хм+|uh+|um+|hmm+)[.,!?…]*$",
+FILLER = re.compile(r"^-?(э+|э-э+|ээ+|м+|мм+|ммм+|а-а+|аа+|эм+|хм+|uh+|um+|hmm+)[.,!?…]*$",
                     re.IGNORECASE)
 SENTENCE_END = re.compile(r"[.!?…]$")
 HOP = 0.01
